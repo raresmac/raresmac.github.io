@@ -52,7 +52,7 @@ public sealed class PortfolioService : IPortfolioService
         {
             Title = "Stitcherina",
             Category = "Web",
-            Description = " Turn memories into thread. Cozy pattern creator & pixel editor for tapestry and cross-stitch lovers.",
+            Description = "Turn memories into thread. Cozy pattern creator & pixel editor for tapestry and cross-stitch lovers.",
             ImageUrl = "images/web/stitcherina.webp",
             GithubUrl = "https://github.com/raresmac/Stitcherina",
             ExternalUrl = "https://raresmac.github.io/Stitcherina/",
@@ -172,6 +172,60 @@ public sealed class PortfolioService : IPortfolioService
             ImageUrl = "images/games/cabineer.webp",
             ExternalUrl = "https://raresmac.itch.io/cabineer",
             Tags = ["Games", ".NET", "C#"]
+        },
+        new Project
+        {
+            Title = "PaintGuesser 2",
+            Category = "Games",
+            Description = "PaintGuesser 2 is an art trivia game made for anyone who enjoys paintings, visits museums, or just wants to test their visual memory.",
+            ImageUrl = "images/games/paintguesser_2.webp",
+            ExternalUrl = "https://play.google.com/store/apps/details?id=com.NamelessRose.PaintGuesser2",
+            Tags = ["Android", "Godot", "Python"]
+        },
+        new Project
+        {
+            Title = "Word Master",
+            Category = "Games",
+            Description = "If you enjoy testing your brain with word puzzles, Word Master brings together six distinct word challenges into one clean, relaxing experience. Whether you want to unwind after a long day or jump straight into a clever mental workout, there is always a fresh puzzle waiting for you.",
+            ImageUrl = "images/games/word_master.webp",
+            ExternalUrl = "https://sbox.game/namelessrose/word_master",
+            Tags = ["Games", "C#", "s&box"]
+        },
+        new Project
+        {
+            Title = "Einstein's Riddle",
+            Category = "Games",
+            Description = "Challenge your logical thinking with a clean, grid-based deduction game.",
+            ImageUrl = "images/games/einsteins_riddle.webp",
+            ExternalUrl = "https://sbox.game/namelessrose/einstein_s_riddle",
+            Tags = ["Games", "C#", "s&box"]
+        },
+        new Project
+        {
+            Title = "FlowBox",
+            Category = "Games",
+            Description = "FlowBox is a relaxing yet clever puzzle game where your goal is simple: pair up matching colors with continuous pipes and fill every single tile on the grid. Played by over 500 players!",
+            ImageUrl = "images/games/flowbox.webp",
+            ExternalUrl = "https://sbox.game/namelessrose/flowbox",
+            Tags = ["Games", "C#", "s&box"]
+        },
+        new Project
+        {
+            Title = "Queens",
+            Category = "Games",
+            Description = "Queens is a minimalist grid puzzle game all about deduction, patience, and satisfying logic.",
+            ImageUrl = "images/games/queens.webp",
+            ExternalUrl = "https://sbox.game/namelessrose/queens",
+            Tags = ["Games", "C#", "s&box"]
+        },
+        new Project
+        {
+            Title = "ColorBox",
+            Category = "Games",
+            Description = "Welcome to ColorBox, a casual puzzle game built around the simple joy of sorting mixed liquids into matching bottles.",
+            ImageUrl = "images/games/colorbox.webp",
+            ExternalUrl = "https://sbox.game/namelessrose/colorbox",
+            Tags = ["Games", "C#", "s&box"]
         },
 
         // TS
