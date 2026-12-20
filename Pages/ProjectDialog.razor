@@ -15,7 +15,7 @@
                 }
                 else
                 {
-                    <img src="@Project.ImageUrl" alt="@Project.Title" class="header-img-responsive" />
+                    <img src="@(string.IsNullOrEmpty(Project.MediaUrl) ? Project.ImageUrl : Project.MediaUrl)" alt="@Project.Title" class="header-img-responsive" />
                 }
             </div>
 
@@ -32,6 +32,21 @@
                 <MudDivider Class="mb-6 opacity-10" />
 
                 <MudText Typo="Typo.body1" Class="description-text">@Project.Description</MudText>
+
+                @if (Project.Highlights is { Count: > 0 })
+                {
+                    <ul class="mt-4 pl-6">
+                        @foreach (var item in Project.Highlights)
+                        {
+                            <li><MudText Typo="Typo.body2">@item</MudText></li>
+                        }
+                    </ul>
+                }
+
+                @if (Project.IsPrivateRepo)
+                {
+                    <MudText Typo="Typo.caption" Class="d-block mt-4 opacity-75">Private commercial repository — walkthrough available on request.</MudText>
+                }
 
                 <div class="mt-10 d-flex flex-wrap gap-4">
                     @if (!string.IsNullOrEmpty(Project.GithubUrl))

@@ -103,10 +103,10 @@ public sealed class PortfolioService : IPortfolioService
         {
             Title = "LOL Predictor",
             Category = "Python",
-            Description = "Neural network trained to predict match outcomes based on lineups.",
+            Description = "Competitive match outcome prediction pipeline featuring leak-free chronological evaluation, Glicko ratings, Factorization Machines, XGBoost, and a calibrated ensemble trained on 109k+ matches.",
             ImageUrl = "images/python/lol_predictor.webp",
             GithubUrl = "https://github.com/raresmac/LOL_Predictor",
-            Tags = ["Python", "ML", "Gaming"]
+            Tags = ["Python", "ML", "XGBoost", "Gaming"]
         },
         new Project
         {
